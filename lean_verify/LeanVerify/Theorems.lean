@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms scrape_files_reentrancy_blocked
+#print axioms scrape_files_underpaid_rejected
+#print axioms scrape_files_zero_owner_rejected
+#print axioms scrape_files_mint_preserves_cap
+#print axioms scrape_files_mint_conserves_supply_diff
+end LeanVerify
